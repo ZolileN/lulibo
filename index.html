@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lulibo Turns 2!</title>
+<meta name="description" content="Join us to celebrate Lulibo's 2nd birthday on Saturday, 30 January 2027 in Somerset West. Tap to open your invite and RSVP.">
+<meta name="theme-color" content="#d7182a">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lulibo-turns-2.vercel.app/">
+<meta property="og:title" content="You're invited to Lulibo's 2nd Birthday! 🏁">
+<meta property="og:description" content="Saturday, 30 January 2027 · Somerset West. Tap to open your invite and RSVP.">
+<meta property="og:image" content="https://lulibo-turns-2.vercel.app/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%81%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: joyful, loud, a kid's race day
+   IDEA: a race-day programme you open from a red envelope
+   PICTURE: little red race car, checkered flags, a track that winds through the page
+   COLOUR and TYPE: racing red, tyre black, white, one flash of yellow; Racing Sans One + Archivo
+   LAYOUT: one phone-width column, full-bleed red/white bands, checkered borders */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141416);--ink:light-dark(#141416,#f4f4f4);--red:#d7182a;--deep:#a50f1e;--blk:#141416;--yel:#ffc400;--card:light-dark(#ffffff,#1e1e22);--soft:light-dark(#f4f4f4,#26262b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--blk);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.page{max-width:480px;margin:0 auto;background:var(--bg);box-shadow:0 0 0 10px var(--blk)}
+.race{font-family:"Racing Sans One",Impact,sans-serif;letter-spacing:.5px;line-height:1.05;text-wrap:balance;margin:0}
+.chk{height:18px;background:repeating-conic-gradient(var(--blk) 0 25%,#fff 0 50%) 0 0/18px 18px}
+.sample{font-size:13px;opacity:.7;text-align:center;margin:6px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="car" viewBox="0 0 200 90">
+    <path d="M12 62 Q14 44 40 42 L70 40 Q84 22 112 22 L124 22 Q136 22 140 38 L176 42 Q192 44 192 60 L192 66 L12 66Z" fill="#d7182a"/>
+    <path d="M12 62 L192 62 L192 66 L12 66Z" fill="#a50f1e"/>
+    <path d="M86 40 Q96 28 112 28 L124 28 Q130 28 132 40Z" fill="#cfe9ff"/>
+    <rect x="150" y="30" width="40" height="7" rx="2" fill="#141416"/>
+    <circle cx="58" cy="44" r="10" fill="#fff"/><text x="58" y="48.5" font-size="13" font-family="Arial Black,Arial" font-weight="900" text-anchor="middle" fill="#141416">1</text>
+    <path d="M30 48 L60 46" stroke="#ffc400" stroke-width="3"/>
+    <g><circle cx="50" cy="66" r="17" fill="#141416"/><circle cx="50" cy="66" r="7" fill="#bbb"/></g>
+    <g><circle cx="158" cy="66" r="17" fill="#141416"/><circle cx="158" cy="66" r="7" fill="#bbb"/></g>
+  </symbol>
+  <symbol id="kid" viewBox="0 0 200 200">
+    <rect width="200" height="200" fill="#ffe1d0"/>
+    <circle cx="100" cy="230" r="90" fill="#d7182a"/>
+    <rect x="86" y="128" width="28" height="22" fill="#f2c2a6"/>
+    <circle cx="100" cy="96" r="44" fill="#f2c2a6"/>
+    <path d="M56 92 Q56 46 100 46 Q144 46 144 92 L144 86 Q120 70 100 72 Q78 70 56 86Z" fill="#3a2418"/>
+    <circle cx="84" cy="100" r="5" fill="#2a1a12"/><circle cx="116" cy="100" r="5" fill="#2a1a12"/>
+    <path d="M86 118 Q100 130 114 118" stroke="#a8473a" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="74" cy="114" r="7" fill="#f59a9a" opacity=".5"/><circle cx="126" cy="114" r="7" fill="#f59a9a" opacity=".5"/>
+    <rect x="84" y="160" width="32" height="10" rx="3" fill="#fff"/>
+  </symbol>
+  <symbol id="flag" viewBox="0 0 60 60">
+    <path d="M6 4 L6 58" stroke="#141416" stroke-width="4" stroke-linecap="round"/>
+    <path d="M8 6 Q30 0 54 8 L54 34 Q30 26 8 32Z" fill="#fff" stroke="#141416" stroke-width="2"/>
+    <g fill="#141416"><rect x="8" y="6" width="9" height="9"/><rect x="26" y="5" width="9" height="9"/><rect x="44" y="7" width="9" height="9"/><rect x="17" y="15" width="9" height="9"/><rect x="35" y="15" width="9" height="9"/><rect x="8" y="23" width="9" height="9"/><rect x="26" y="23" width="9" height="9"/><rect x="44" y="24" width="9" height="9"/></g>
+  </symbol>
+</svg>
+
+<!-- ENVELOPE INTRO -->
+<style>
+#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:#fff;transition:opacity .6s,visibility .6s}
+#intro.gone{opacity:0;visibility:hidden}
+.env{position:relative;width:min(78vw,320px);aspect-ratio:1/.78;margin-top:60px}
+.env .back{position:absolute;inset:0;background:var(--deep);border-radius:6px}
+.env .letter{position:absolute;left:7%;right:7%;top:-38%;height:96%;background:#fff;border-radius:6px;box-shadow:0 6px 20px #0003;display:grid;place-items:center;text-align:center;padding:14px;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.env .letter .race{color:var(--red);font-size:clamp(32px,10vw,44px);transform:rotate(-4deg)}
+.env .front{position:absolute;inset:0;background:linear-gradient(160deg,#e42435,var(--red));clip-path:polygon(0 30%,50% 62%,100% 30%,100% 100%,0 100%);border-radius:6px}
+.env .fl{position:absolute;width:64px;top:-62%}
+.wheel{position:absolute;left:50%;bottom:8%;translate:-50% 0;width:72px;height:72px;border-radius:50%;border:0;background:var(--blk);cursor:pointer;display:grid;place-items:center;box-shadow:0 0 0 4px #fff,0 6px 16px #0006;animation:pulse 1.6s infinite}
+.wheel span{width:30px;height:30px;border-radius:50%;background:radial-gradient(#ddd 30%,#888 31% 38%,#ddd 39%)}
+.wheel:focus-visible{outline:3px solid var(--yel);outline-offset:4px}
+@keyframes pulse{50%{transform:scale(1.08)}}
+#intro p{font-size:13px;font-weight:800;letter-spacing:.5px;color:#141416;margin:26px 0 0;text-align:center}
+#intro.open .letter{transform:translateY(-30%)}
+</style>
+<div id="intro">
+  <div>
+    <div class="env">
+      <div class="back"></div>
+      <div class="letter"><div><svg width="70" height="32" viewBox="0 0 200 90"><use href="#car"/></svg><h2 class="race">You're<br>Invited!</h2></div></div>
+      <svg class="fl" style="left:-14%" viewBox="0 0 60 60"><use href="#flag"/></svg>
+      <svg class="fl" style="right:-14%;transform:scaleX(-1)" viewBox="0 0 60 60"><use href="#flag"/></svg>
+      <div class="front"></div>
+      <button class="wheel" id="openBtn" aria-label="Open the invitation"><span></span></button>
+    </div>
+    <p>TAP THE WHEEL TO OPEN</p>
+  </div>
+</div>
+
+<div class="page">
+
+<!-- HERO -->
+<style>
+.hero{position:relative;padding:22px 18px 10px;background:linear-gradient(var(--red) 0 38%,var(--bg) 38%)}
+.top{display:flex;justify-content:space-between;align-items:flex-start}
+.polaroid{width:46%;background:#fff;padding:8px 8px 22px;transform:rotate(-5deg);box-shadow:0 8px 20px #0004;border-radius:3px}
+.polaroid img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.music{width:78px;height:78px;border-radius:50%;border:4px solid #fff;background:var(--blk);color:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 16px #0005;margin:8px 6px 0 0}
+.music svg{width:30px;height:30px}
+.music:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.music.on{animation:spin 3s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mlab{font-size:13px;font-weight:800;color:#fff;text-align:center;margin-top:6px}
+.title{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:end;margin-top:16px}
+.one{font-size:clamp(150px,44vw,200px);color:var(--blk);-webkit-text-stroke:0;text-shadow:6px 6px 0 var(--red);line-height:.8}
+:root[data-theme=dark] .one{color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .one{color:#fff}}
+.ticket{border:4px solid var(--blk);border-radius:14px;padding:16px 12px;text-align:center;background:var(--card);position:relative}
+:root[data-theme=dark] .ticket{border-color:#fff}
+.ticket small{font-size:13px;font-weight:800;letter-spacing:.5px}
+.ticket h1{font-size:clamp(34px,10vw,46px);color:var(--red);margin:6px 0 4px}
+.ticket .what{font-weight:800;font-size:17px;line-height:1.2}
+.date{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:10px;font-weight:800}
+.date b{font-family:"Racing Sans One";font-size:34px;background:var(--red);color:#fff;border-radius:8px;padding:0 10px;line-height:1.2}
+.road{height:58px;margin:14px -18px 0;position:relative;background:linear-gradient(transparent 60%,var(--blk) 60% 94%,transparent 94%)}
+.road::after{content:"";position:absolute;left:0;right:0;top:76%;border-top:3px dashed #fff}
+.road svg{position:absolute;bottom:2px;width:130px;height:60px;animation:drive 6s ease-in-out infinite alternate}
+@keyframes drive{from{left:-4%}to{left:66%}}
+</style>
+<section class="hero">
+  <div class="top">
+    <div class="polaroid"><img src="img/hero.jpg" alt="Lulibo out for dinner in his striped shirt"></div>
+    <div><button class="music" id="music" aria-label="Play music"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button><div class="mlab">Play music</div></div>
+  </div>
+  <div class="title">
+    <div class="race one">2</div>
+    <div class="ticket">
+      <small>JOIN US AS WE CELEBRATE</small>
+      <h1 class="race">Lulibo Whitelane</h1>
+      <div class="what">2nd Birthday Party</div>
+      <div class="date"><span>JAN</span><b>30</b><span>SAT</span></div>
+    </div>
+  </div>
+  <div class="road"><svg viewBox="0 0 200 90"><use href="#car"/></svg></div>
+</section>
+
+<!-- LOCATION GUIDE -->
+<style>
+.banner{display:block;width:fit-content;margin:0 auto;background:var(--red);color:#fff;padding:8px 26px;font-size:28px;clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%)}
+.loc{padding:28px 18px 34px}
+.stops{position:relative;margin-top:22px;display:grid;gap:26px;padding-left:44px}
+.stops::before{content:"";position:absolute;left:12px;top:6px;bottom:6px;width:18px;background:var(--blk);border-radius:9px}
+.stops::after{content:"";position:absolute;left:20px;top:14px;bottom:14px;border-left:2px dashed #fff}
+.stop{position:relative}
+.stop::before{content:"";position:absolute;left:-40px;top:2px;width:26px;height:26px;border-radius:50%;background:var(--yel);border:4px solid var(--blk);z-index:1}
+.stop h3{color:var(--red);font-size:26px}
+.stop p{margin:4px 0}
+.time{font-family:"Racing Sans One";font-size:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--blk);color:#fff;font-weight:800;text-decoration:none;border:0;font:800 15px Archivo,sans-serif;cursor:pointer}
+:root[data-theme=dark] .btn{background:#fff;color:var(--blk)}
+.btn:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.finish{display:flex;justify-content:flex-end;margin-top:-8px}
+</style>
+<div class="chk"></div>
+<section class="loc">
+  <h2 class="race banner">Location Guide</h2>
+  <div class="stops">
+    <div class="stop">
+      <h3 class="race">Party venue</h3>
+      <p>68 Andries Pretorius Street<br>Somerset West</p>
+      <p class="time">Sat, 30 January 2027</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=68+Andries+Pretorius+Street%2C+Somerset+West">Open in Google Maps</a>
+    </div>
+  </div>
+  <div class="finish"><svg width="56" height="56" viewBox="0 0 60 60"><use href="#flag"/></svg></div>
+</section>
+
+<!-- GALLERY -->
+<style>
+.gal{background:var(--red);padding:30px 0 34px;color:#fff}
+.gal h2{text-align:center;font-size:38px}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 18% 10px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.ring{flex:0 0 64%;scroll-snap-align:center;aspect-ratio:1;border-radius:50%;padding:12px;background:repeating-conic-gradient(#141416 0 12.5%,#fff 0 25%) 50%/34px 34px;box-shadow:0 10px 24px #0005}
+.ring img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;border:5px solid #fff}
+.gnav{display:flex;justify-content:center;gap:14px;margin-top:10px}
+.gnav button{width:48px;height:48px;border-radius:50%;border:3px solid #fff;background:transparent;color:#fff;font:800 20px Archivo;cursor:pointer}
+.gnav button:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+</style>
+<div class="chk"></div>
+<section class="gal">
+  <h2 class="race">Lulibo's Journey</h2>
+  <div class="strip" id="strip" tabindex="0" aria-label="Photo gallery"></div>
+  <div class="gnav"><button id="prev" aria-label="Previous photo">‹</button><button id="next" aria-label="Next photo">›</button></div>
+</section>
+<div class="chk"></div>
+
+<!-- DRESS CODE -->
+<style>
+.dress{padding:34px 18px}
+.oval{margin:22px auto 0;max-width:400px;border:16px solid var(--blk);border-radius:999px;padding:26px 20px;text-align:center;position:relative;outline:2px dashed #fff;outline-offset:-24px}
+:root[data-theme=dark] .oval{border-color:#3a3a40}
+.oval p{margin:0 0 14px;font-weight:800;font-size:15px}
+.dots{display:flex;justify-content:center;gap:16px}
+.dots i{width:44px;height:44px;border-radius:50%;border:4px solid var(--soft);box-shadow:0 0 0 2px var(--blk)}
+.oval svg{position:absolute;bottom:-34px;left:50%;translate:-50% 0;width:120px;height:54px}
+</style>
+<section class="dress">
+  <h2 class="race banner">Dress Code</h2>
+  <div class="oval">
+    <p>You can wear casual clothes in shades of these colours</p>
+    <div class="dots"><i style="background:#141416" title="Black"></i><i style="background:#d7182a" title="Red"></i><i style="background:#ffc400" title="Yellow"></i></div>
+    <svg viewBox="0 0 200 90"><use href="#car"/></svg>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<style>
+.count{padding:40px 18px 0;text-align:center}
+.arch{position:relative;margin:0 auto;max-width:400px;padding-top:20px}
+.arch .chk{border-radius:10px 10px 0 0;height:26px;background-size:26px 26px}
+.arch h2{font-size:clamp(32px,9vw,42px);color:var(--red)}
+.kid{width:120px;height:120px;border-radius:50%;margin:14px auto 0;overflow:hidden;border:5px solid var(--red)}
+.kid img{width:100%;height:100%;display:block;object-fit:cover}
+.clock{margin:18px -18px 0;background:var(--blk);color:#fff;padding:20px 12px 24px}
+.clock small{font-weight:800;font-size:13px;letter-spacing:.5px}
+.digits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:380px;margin:10px auto 0}
+.digits div{font-family:"Racing Sans One";font-size:clamp(34px,11vw,48px);line-height:1}
+.digits div:last-child{color:var(--yel)}
+.digits span{display:block;font:800 13px Archivo;color:#bbb;margin-top:4px}
+</style>
+<section class="count">
+  <div class="arch">
+    <div class="chk"></div>
+    <h2 class="race" style="margin-top:10px">The Countdown</h2>
+    <div class="kid"><img src="img/count.jpg" alt="Lulibo in his high chair"></div>
+  </div>
+  <div class="clock">
+    <small id="cdLabel">DAYS BEFORE MY BIG DAY!</small>
+    <div class="digits" aria-live="polite">
+      <div><b id="dd">--</b><span>Days</span></div>
+      <div><b id="hh">--</b><span>Hours</span></div>
+      <div><b id="mm">--</b><span>Minutes</span></div>
+      <div><b id="ss">--</b><span>Seconds</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- RSVP -->
+<style>
+.rsvp{background:var(--red);padding:34px 18px 40px}
+.rsvp h2{font-size:64px;color:#fff;text-align:center;text-shadow:4px 4px 0 var(--blk)}
+.rsvp .lead{color:#fff;text-align:center;margin:8px auto 20px;max-width:34ch}
+.f{background:var(--card);border-radius:12px;padding:16px;margin-bottom:12px}
+.f label,.f legend{font-weight:800;display:block;margin-bottom:8px}
+.f input[type=text],.f input[type=number],.f textarea{width:100%;font:16px Archivo;padding:12px;border:2px solid var(--soft);border-radius:8px;background:var(--bg);color:var(--ink)}
+.f input:focus,.f textarea:focus{outline:3px solid var(--yel);border-color:var(--blk)}
+.f fieldset{border:0;margin:0;padding:0}
+.opt{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.opt input{width:22px;height:22px;accent-color:var(--red)}
+.req{color:var(--red)}
+.err{color:var(--red);font-size:14px;font-weight:600;margin:6px 0 0;display:none}
+.err.show{display:block}
+.rsvp .btn{background:var(--blk);color:#fff;width:100%;justify-content:center;font-size:17px;min-height:52px}
+.done{display:none;background:var(--card);border-radius:12px;padding:20px;text-align:center}
+.done h3{color:var(--red);font-size:30px}
+.done .btn{margin-top:12px;background:#1fa855}
+.hint{font-size:13px;color:#fff;text-align:center;margin-top:12px;opacity:.9}
+</style>
+<div class="chk"></div>
+<section class="rsvp">
+  <h2 class="race">RSVP</h2>
+  <p class="lead">We can't wait to celebrate with you! Please let us know if you can make it.</p>
+  <form id="form" novalidate>
+    <div class="f"><label for="name">Your name <span class="req">*</span></label><input type="text" id="name" autocomplete="name" placeholder="e.g. Aunty Nomsa"><p class="err" id="eName">Please add your name</p></div>
+    <div class="f"><fieldset><legend>Are you coming? <span class="req">*</span></legend>
+      <label class="opt"><input type="radio" name="go" value="yes"> Absolutely, wouldn't miss it!</label>
+      <label class="opt"><input type="radio" name="go" value="no"> Sorry, can't make it this time</label>
+    </fieldset><p class="err" id="eGo">Please choose one</p></div>
+    <div class="f"><label for="num">Number of guests attending</label><input type="number" id="num" min="1" max="10" value="1" inputmode="numeric"></div>
+    <div class="f"><label for="msg">Message for the birthday boy</label><textarea id="msg" rows="2" placeholder="Optional"></textarea></div>
+    <button class="btn" type="submit">Submit RSVP</button>
+  </form>
+  <div class="done" id="done">
+    <h3 class="race" id="doneT">Thank you!</h3>
+    <p id="doneP"></p>
+    <a class="btn" id="wa" href="#">Send RSVP on WhatsApp</a>
+    <p style="font-size:13px;margin-top:10px">Your RSVP is only received once you send the WhatsApp message.</p>
+  </div>
+  <p class="hint">RSVPs go to 074 445 3932 on WhatsApp</p>
+</section>
+
+<!-- FOOTER -->
+<style>
+.foot{background:var(--blk);color:#fff;text-align:center;padding:30px 18px 36px;position:relative;overflow:hidden}
+.foot h2{font-size:clamp(34px,10vw,46px);color:var(--yel);transform:rotate(-3deg)}
+.foot p{margin:10px 0 0}
+.flames{height:40px;margin:20px -18px -36px;background:radial-gradient(circle at 50% 100%,var(--yel) 0 30%,#ff7a00 31% 55%,var(--red) 56% 70%,transparent 71%) 0 100%/44px 44px repeat-x}
+</style>
+<div class="chk"></div>
+<footer class="foot">
+  <h2 class="race">See you on my special day!</h2>
+  <p>Love, <b>Lulibo</b> 🏁</p>
+  <div class="flames"></div>
+</footer>
+</div>
+
+<script>
+{
+const EVENT = new Date(2027, 0, 30, 0, 0, 0); // Sat 30 Jan 2027
+const WA_NUMBER = "27744453932";               // WhatsApp number, international format
+const CHILD = "Lulibo";
+
+/* envelope */
+const intro = document.getElementById("intro");
+document.getElementById("openBtn").addEventListener("click", () => {
+  intro.classList.add("open");
+  startMusic();
+  setTimeout(() => intro.classList.add("gone"), 900);
+});
+
+/* music: the birthday song, looped */
+const song = new Audio("audio/birthday-song.mp3");
+song.loop = true; song.preload = "auto";
+let playing = false;
+const mBtn = document.getElementById("music");
+function startMusic(){
+  try {
+    const p = song.play();
+    playing = true; setMusicUI();
+    if (p && p.catch) p.catch(() => { playing = false; setMusicUI(); });
+  } catch (e) {}
+}
+function stopMusic(){ song.pause(); playing = false; setMusicUI(); }
+function setMusicUI(){
+  mBtn.classList.toggle("on", playing);
+  mBtn.setAttribute("aria-label", playing ? "Pause music" : "Play music");
+  mBtn.innerHTML = playing ? '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>'
+                           : '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+  mBtn.nextElementSibling.textContent = playing ? "Pause music" : "Play music";
+}
+mBtn.addEventListener("click", () => playing ? stopMusic() : startMusic());
+
+/* gallery */
+const strip = document.getElementById("strip");
+const pics = [["g1","Newborn Lulibo asleep"],["g2","Laughing in his Mama's Boy outfit"],["g3","At the restaurant in his high chair"],["g4","By the lake"],["g5","With Dad"],["g6","With Mom"],["g8","Colouring in at the restaurant"],["g9","Checking the phone at dinner"],["g10","Smiling in his dungarees"],["g7","Running on the beach"]];
+strip.innerHTML = pics.map(([f,a]) => `<div class="ring"><img src="img/${f}.jpg" alt="${a}" loading="lazy"></div>`).join("");
+const rings = [...strip.children];
+let gi = 0;
+function go(d){ gi = Math.max(0, Math.min(rings.length - 1, gi + d)); rings[gi].scrollIntoView({behavior:"smooth", block:"nearest", inline:"center"}); }
+document.getElementById("prev").addEventListener("click", () => go(-1));
+document.getElementById("next").addEventListener("click", () => go(1));
+strip.addEventListener("keydown", e => { if (e.key === "ArrowLeft") go(-1); if (e.key === "ArrowRight") go(1); });
+
+/* countdown */
+const pad = n => String(n).padStart(2, "0");
+const el = id => document.getElementById(id);
+function count(){
+  let s = Math.max(0, Math.floor((EVENT - new Date()) / 1000));
+  el("dd").textContent = pad(Math.floor(s / 86400)); s %= 86400;
+  el("hh").textContent = pad(Math.floor(s / 3600)); s %= 3600;
+  el("mm").textContent = pad(Math.floor(s / 60));
+  el("ss").textContent = pad(s % 60);
+  if (EVENT - new Date() <= 0) el("cdLabel").textContent = "IT'S RACE DAY!";
+}
+count(); setInterval(count, 1000);
+
+/* RSVP → WhatsApp */
+el("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const name = el("name").value.trim();
+  const go = (document.querySelector('input[name=go]:checked') || {}).value;
+  el("eName").classList.toggle("show", !name);
+  el("eGo").classList.toggle("show", !go);
+  if (!name || !go) return;
+  const n = Math.max(1, parseInt(el("num").value, 10) || 1);
+  const msg = el("msg").value.trim();
+  const text = go === "yes"
+    ? `RSVP for ${CHILD}'s 2nd Birthday 🏁\nName: ${name}\nComing: YES\nGuests: ${n}` + (msg ? `\nMessage: ${msg}` : "")
+    : `RSVP for ${CHILD}'s 2nd Birthday 🏁\nName: ${name}\nComing: Sorry, can't make it` + (msg ? `\nMessage: ${msg}` : "");
+  el("wa").href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+  el("doneT").textContent = go === "yes" ? "See you at the finish line!" : "We'll miss you!";
+  el("doneP").textContent = go === "yes" ? `Thanks ${name} — ${n} guest${n > 1 ? "s" : ""} noted.` : `Thanks for letting us know, ${name}.`;
+  el("form").style.display = "none";
+  el("done").style.display = "block";
+});
+}
+</script>
+</body>
+</html>
