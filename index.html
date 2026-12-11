@@ -282,8 +282,8 @@ body{margin:0;background:var(--blk);color:var(--ink);font:16px/1.55 Archivo,syst
   <div class="done" id="done">
     <h3 class="race" id="doneT">Thank you!</h3>
     <p id="doneP"></p>
-    <a class="btn" id="wa" href="#">Send RSVP on WhatsApp</a>
-    <p style="font-size:13px;margin-top:10px">Your RSVP is only received once you send the WhatsApp message.</p>
+    <p style="font-size:13px;margin-top:10px">Your RSVP is only received once you press send in WhatsApp.</p>
+    <a class="btn" id="wa" href="#">WhatsApp didn't open? Tap here</a>
   </div>
   <p class="hint">RSVPs go to 074 445 3932 on WhatsApp</p>
 </section>
@@ -376,11 +376,14 @@ el("form").addEventListener("submit", e => {
   const text = go === "yes"
     ? `RSVP for ${CHILD}'s 2nd Birthday 🏁\nName: ${name}\nComing: YES\nGuests: ${n}` + (msg ? `\nMessage: ${msg}` : "")
     : `RSVP for ${CHILD}'s 2nd Birthday 🏁\nName: ${name}\nComing: Sorry, can't make it` + (msg ? `\nMessage: ${msg}` : "");
-  el("wa").href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+  const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+  el("wa").href = waUrl;
   el("doneT").textContent = go === "yes" ? "See you at the finish line!" : "We'll miss you!";
   el("doneP").textContent = go === "yes" ? `Thanks ${name} — ${n} guest${n > 1 ? "s" : ""} noted.` : `Thanks for letting us know, ${name}.`;
   el("form").style.display = "none";
   el("done").style.display = "block";
+  // Open WhatsApp straight away with the RSVP ready to send
+  window.location.href = waUrl;
 });
 }
 </script>
